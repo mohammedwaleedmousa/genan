@@ -5,9 +5,9 @@
 @layer base {
   :root {
     /* Genan storefront palette */
-    --genan-burgundy: #74162D;
-    --genan-burgundy-hover: #591123;
-    --genan-burgundy-soft: #F7ECEF;
+    --genan-burgundy: #087F80;
+    --genan-burgundy-hover: #066566;
+    --genan-burgundy-soft: #EAF6F4;
     --background: 0 0% 100%;
     --foreground: 0 0% 5.5%;
 
