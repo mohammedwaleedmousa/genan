@@ -758,3 +758,6 @@ html[data-genan-gold-numbers="true"] :is(
   caret-color: #0E0E0E;
   font-variant-numeric: tabular-nums;
 }
+
+/* Preserve the original raster wordmark geometry while matching the storefront palette. */
+.genan-auth-wordmark { filter: url("/brand/genan-wordmark-color.svg#turquoise"); }

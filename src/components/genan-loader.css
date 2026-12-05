@@ -20,7 +20,7 @@
 
 .genan-loading-wordmark {
   padding-left: .24em;
-  color: #171717;
+  color: var(--genan-burgundy, #087F80);
   font-family: "Playfair Display", "Cormorant Garamond", Georgia, serif;
   font-size: clamp(32px, 6vw, 42px);
   font-weight: 500;

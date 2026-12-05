@@ -64,8 +64,8 @@ const Footer = () => (
     {/* Wordmark, boutique description and contact card mirror the second photo. */}
     <section aria-label="عن جنان" className="mx-auto w-full max-w-[1080px] px-5 pb-12 pt-11 sm:px-8 sm:pb-14 sm:pt-16">
       <div className="flex items-baseline justify-end gap-3" dir="ltr">
-        <span dir="rtl" className="text-[12px] leading-none text-[#8A8A8A] sm:text-sm">جنان</span>
-        <span className="font-serif text-[46px] font-medium leading-none tracking-[0.10em] text-[#0E0E0E] sm:text-[64px] md:text-[74px]">
+        <span dir="rtl" className="text-[12px] leading-none text-burgundy sm:text-sm">جنان</span>
+        <span className="font-serif text-[46px] font-medium leading-none tracking-[0.10em] text-burgundy sm:text-[64px] md:text-[74px]">
           GENAN
         </span>
       </div>
